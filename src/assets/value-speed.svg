@@ -1,0 +1,9 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Lightning bolt -->
+  <path d="M 35 5 L 20 30 L 30 30 L 25 55 L 45 25 L 33 25 Z" fill="#0F4C3A" stroke="#0F4C3A" stroke-width="2" stroke-linejoin="round"/>
+  
+  <!-- Speed lines -->
+  <line x1="10" y1="15" x2="18" y2="15" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  <line x1="8" y1="22" x2="16" y2="22" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  <line x1="6" y1="29" x2="14" y2="29" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+</svg>

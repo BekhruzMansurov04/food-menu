@@ -1,0 +1,350 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.resto-pricing-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Header */
+
+.pcon {
+  width: 100%;
+  max-width: 1000px;
+  background: #082b08;
+  color: white;
+  border-radius: 18px;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.pcon h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.pcon h3 {
+  font-weight: 400;
+}
+
+/* Pricing Card */
+
+.pricing-card {
+  width: 100%;
+  max-width: 460px;
+  background: white;
+  border: 2px solid #082b08;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.most-popular-tag {
+  display: inline-block;
+  background: #eef5ef;
+  color: #082b08;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 7px 16px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.plan-title {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.plan-subtitle {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.price-box {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.price-value {
+  font-size: 48px;
+  color: #064e3b;
+  font-weight: bold;
+}
+
+.price-currency {
+  color: #64748b;
+}
+
+.trial-text {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #082b08;
+  font-weight: 600;
+}
+
+.features-list {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.icon-checkmark {
+  width: 20px;
+  height: 20px;
+  background: #e7f8ec;
+  color: green;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-checkmark svg {
+  width: 12px;
+  height: 12px;
+}
+
+.btn-get-started {
+  width: 100%;
+  padding: 15px;
+  background: #082b08;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn-get-started:hover {
+  background: #0b3d0b;
+}
+/* =========================
+   FAQ
+========================= */
+
+.pp {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.p1,
+.p2,
+.p3,
+.p4 {
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.p1:hover,
+.p2:hover,
+.p3:hover,
+.p4:hover {
+  background: #e2e8f0;
+}
+
+.p1 h3,
+.p2 h3,
+.p3 h3,
+.p4 h3 {
+  color: #082b08;
+  margin-bottom: 8px;
+}
+
+.p1 p,
+.p2 p,
+.p3 p,
+.p4 p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* =========================
+   Modal
+========================= */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  width: 90%;
+  max-width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  border: none;
+  background: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.modal-box h3 {
+  margin-bottom: 10px;
+}
+
+.modal-box p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.phone-field {
+  display: flex;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.phone-dropdown-trigger {
+  background: #f8fafc;
+  padding: 12px 15px;
+  cursor: pointer;
+  font-weight: 600;
+  border-right: 1px solid #cbd5e1;
+}
+
+.phone-dropdown-list {
+  position: absolute;
+  top: 105%;
+  left: 0;
+  width: 110px;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 5;
+}
+
+.phone-dropdown-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.phone-dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+.phone-field input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px;
+}
+
+.btn-modal-submit {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #082b08;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.btn-modal-submit:hover {
+  background: #0b3d0b;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width:768px) {
+
+  .pcon h1 {
+    font-size: 30px;
+  }
+
+  .pricing-card {
+    padding: 25px;
+  }
+
+  .price-value {
+    font-size: 38px;
+  }
+
+  .plan-title {
+    font-size: 24px;
+  }
+
+}
+
+@media (max-width:480px) {
+
+  .pcon {
+    padding: 30px 15px;
+  }
+
+  .pcon h1 {
+    font-size: 24px;
+  }
+
+  .pcon h3 {
+    font-size: 15px;
+  }
+
+  .pricing-card {
+    padding: 20px;
+  }
+
+  .price-value {
+    font-size: 32px;
+  }
+
+  .feature-item {
+    font-size: 14px;
+  }
+
+  .btn-get-started,
+  .btn-modal-submit {
+    font-size: 15px;
+  }
+
+}

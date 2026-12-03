@@ -1,0 +1,19 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Strong arm/muscle -->
+  <path d="M 15 35 Q 15 25 25 25 L 30 25 Q 35 25 35 30 L 35 45 Q 35 50 30 50 L 20 50 Q 15 50 15 45 Z" fill="none" stroke="#0F4C3A" stroke-width="2.5"/>
+  
+  <!-- Bicep bump -->
+  <path d="M 25 25 Q 28 20 32 25" fill="none" stroke="#0F4C3A" stroke-width="2.5"/>
+  <circle cx="28" cy="22" r="5" fill="none" stroke="#0F4C3A" stroke-width="2.5"/>
+  
+  <!-- Fist -->
+  <rect x="35" y="35" width="10" height="12" rx="2" fill="none" stroke="#0F4C3A" stroke-width="2.5"/>
+  <line x1="37" y1="35" x2="37" y2="47" stroke="#0F4C3A" stroke-width="1.5"/>
+  <line x1="40" y1="35" x2="40" y2="47" stroke="#0F4C3A" stroke-width="1.5"/>
+  <line x1="43" y1="35" x2="43" y2="47" stroke="#0F4C3A" stroke-width="1.5"/>
+  
+  <!-- Power lines -->
+  <line x1="48" y1="30" x2="52" y2="26" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="48" y1="38" x2="54" y2="38" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="48" y1="46" x2="52" y2="50" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Target/bullseye -->
+  <circle cx="30" cy="30" r="25" stroke="#0F4C3A" stroke-width="2.5" fill="none"/>
+  <circle cx="30" cy="30" r="18" stroke="#0F4C3A" stroke-width="2.5" fill="none"/>
+  <circle cx="30" cy="30" r="11" stroke="#0F4C3A" stroke-width="2.5" fill="none"/>
+  <circle cx="30" cy="30" r="5" fill="#0F4C3A"/>
+  
+  <!-- Arrow hitting center -->
+  <line x1="45" y1="15" x2="33" y2="27" stroke="#0F4C3A" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 45 15 L 42 12 L 48 12 Z" fill="#0F4C3A"/>
+  <path d="M 45 15 L 48 18 L 48 12 Z" fill="#0F4C3A"/>
+</svg>

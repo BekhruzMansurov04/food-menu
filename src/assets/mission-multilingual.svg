@@ -1,0 +1,13 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Globe -->
+  <circle cx="30" cy="30" r="23" stroke="#0F4C3A" stroke-width="2.5" fill="none"/>
+  <ellipse cx="30" cy="30" rx="10" ry="23" stroke="#0F4C3A" stroke-width="2" fill="none"/>
+  <line x1="7" y1="30" x2="53" y2="30" stroke="#0F4C3A" stroke-width="2"/>
+  <path d="M 12 18 Q 30 20 48 18" stroke="#0F4C3A" stroke-width="1.5" fill="none"/>
+  <path d="M 12 42 Q 30 40 48 42" stroke="#0F4C3A" stroke-width="1.5" fill="none"/>
+  
+  <!-- Language symbols -->
+  <text x="20" y="15" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0F4C3A">A</text>
+  <text x="38" y="15" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0F4C3A">Я</text>
+  <text x="20" y="50" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0F4C3A">中</text>
+</svg>
